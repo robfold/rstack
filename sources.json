@@ -1,5 +1,5 @@
 {
-  "note": "Skills copied verbatim from these pinned commits by scripts/sync.sh into plugins/<plugin>/skills/. Bump a commit, rerun sync, commit the result.",
+  "note": "Skills synced from these pinned commits by scripts/sync.sh into plugins/<plugin>/skills/. Bump a commit, rerun sync, commit the result.",
   "sources": [
     {
       "repo": "robfold/do-the-thing",

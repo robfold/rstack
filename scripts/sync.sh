@@ -34,3 +34,5 @@ for (const x of s) console.log([x.repo, x.commit, x.skills.join(","), x.plugin, 
     for f in "${rf[@]}"; do cp "$dir/$f" "$root/plugins/$plugin/$f"; echo "synced $plugin/$f  <- $repo@${commit:0:7}"; done
   fi
 done
+
+node "$root/scripts/filter-references.mjs"

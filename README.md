@@ -13,7 +13,11 @@ It is built for one model family. Opus leads. Subagents run on Opus, Sonnet, or 
 /plugin install rstack@robfold
 ```
 
-Then start any rigorous task with `/rstack:rob-mode`.
+For example, in Claude Code:
+
+```text
+/rstack:rob-mode A CSV export drops the last row. Create a failing test, fix the bug, and show the test result.
+```
 
 The same marketplace carries everything robfold publishes:
 
@@ -57,7 +61,7 @@ Two subagents ship with it. `rob-agent` is a worker that follows rob-mode. `rob-
 
 ## Sources
 
-Every bundled skill except `rob-mode` is copied verbatim from its own robfold repository at a pinned commit. `sources.json` lists them, along with the scope-harisen pin. Each skill folder keeps its source LICENSE. When a skill links to a file at its source repository root, `root_files` copies that file to the plugin root so the link still resolves.
+Every bundled skill except `rob-mode` comes from its own robfold repository at a pinned commit. Sync filters related links to the public repositories listed for this bundle. `sources.json` lists them, along with the scope-harisen pin. Each skill folder keeps its source LICENSE. When a skill links to a file at its source repository root, `root_files` copies that file to the plugin root so the link still resolves.
 
 ```bash
 ./scripts/sync.sh        # copy pinned skills into plugins/<plugin>/skills/

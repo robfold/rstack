@@ -40,7 +40,6 @@ These sections were read on O'Reilly Learning for this skill. The book is about 
 
 ## Related skills
 
-- [intent-interview](https://github.com/robfold/intent-interview): finds what the user wants when the request is still fuzzy. It gives no recommendation on questions about intent. Run it before this skill.
 - [term-keeper](../../term-keeper/SKILL.md) in this repository: settles the words a decision uses.
 - [poke-holes-with-terms](../../poke-holes-with-terms/SKILL.md) in this repository: runs both in one session.
 - [architecture-decisions](https://github.com/robfold/architecture-decisions): writes the full record for a decision that is hard to reverse.

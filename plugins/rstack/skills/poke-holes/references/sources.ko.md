@@ -46,7 +46,6 @@
 
 ## 함께 쓰는 스킬
 
-- [intent-interview](https://github.com/robfold/intent-interview): 요청이 아직 흐릴 때 사용자가 무엇을 원하는지 찾는다. 의도를 묻는 질문에는 추천을 붙이지 않는다. 이 스킬보다 먼저 돌린다.
 - 이 저장소의 [term-keeper](../../term-keeper/SKILL.ko.md): 결정에 쓰는 말을 정한다.
 - 이 저장소의 [poke-holes-with-terms](../../poke-holes-with-terms/SKILL.ko.md): 둘을 한 세션에서 함께 돌린다.
 - [architecture-decisions](https://github.com/robfold/architecture-decisions): 되돌리기 어려운 결정의 전체 기록을 쓴다.

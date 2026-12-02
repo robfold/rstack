@@ -13,9 +13,13 @@ Claude Code에서 Claude Opus로 일할 때 쓰는 Rob의 스킬 묶음입니다
 /plugin install rstack@robfold
 ```
 
-꼼꼼해야 하는 일은 `/rstack:rob-mode`로 시작합니다.
+Claude Code에서 다음과 같이 요청할 수 있습니다.
 
-한국어 글쓰기 스킬 12개는 `rstack-writing-ko`, 범위 이탈을 잡는 훅은 `scope-harisen`입니다. 같은 marketplace에서 설치합니다.
+```text
+/rstack:rob-mode CSV를 내보내면 마지막 줄이 빠진다. 실패하는 테스트를 만들고 버그를 고친 뒤 테스트 결과를 보여 줘.
+```
+
+한국어 글쓰기 스킬 10개는 `rstack-writing-ko`, 범위 이탈을 잡는 훅은 `scope-harisen`입니다. 같은 marketplace에서 설치합니다.
 
 ```bash
 /plugin install rstack-writing-ko@robfold
