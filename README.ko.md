@@ -1,0 +1,24 @@
+# rstack
+
+Claude Code에서 Claude Opus로 일할 때 쓰는 Rob의 스킬 묶음입니다.
+
+에이전트는 안 끝난 일을 끝났다고 하고, 엉뚱한 곳을 고치고, 사람을 붙잡는 서술형 질문을 던집니다. rstack은 그걸 막는 스킬 모음입니다. 모든 주장에는 증거를 붙이고, 고치기 전에 실패하는 검사부터 만들고, 결정은 한 번에 하나씩 묻고, 서브에이전트는 정확도를 살 때만 씁니다.
+
+모델은 한 계열만 씁니다. Opus가 이끌고 서브에이전트는 일에 맞춰 Opus·Sonnet·Haiku를 씁니다.
+
+## 설치
+
+```bash
+/plugin marketplace add robfold/rstack
+/plugin install rstack@robfold
+```
+
+꼼꼼해야 하는 일은 `/rstack:rob-mode`로 시작합니다.
+
+한국어 글쓰기 스킬 12개는 `rstack-writing-ko`, 범위 이탈을 잡는 훅은 `scope-harisen`입니다. 같은 marketplace에서 설치합니다.
+
+```bash
+/plugin install rstack-writing-ko@robfold
+/plugin install scope-harisen@robfold
+```
+ 묶인 스킬 목록과 갱신 방법은 영어 README에 있습니다.

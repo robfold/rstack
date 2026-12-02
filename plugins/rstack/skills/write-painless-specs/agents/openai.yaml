@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Painless Specs"
+  short_description: "Turn fuzzy ideas into readable behavior specs"
+  default_prompt: "Use $write-painless-specs to turn this feature idea into a readable functional spec with concrete behavior examples."

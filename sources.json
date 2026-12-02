@@ -1,0 +1,154 @@
+{
+  "note": "Skills copied verbatim from these pinned commits by scripts/sync.sh into plugins/<plugin>/skills/. Bump a commit, rerun sync, commit the result.",
+  "sources": [
+    {
+      "repo": "robfold/do-the-thing",
+      "commit": "ee6eda0f60aa742231f3f40a3f0ae65151289e9c",
+      "skills": [
+        "do-the-thing"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/one-word-one-thing",
+      "commit": "676478478dd7ffee8eb154c81efb5cdcecc46bf9",
+      "skills": [
+        "poke-holes",
+        "term-keeper",
+        "poke-holes-with-terms"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/painless-spec",
+      "commit": "92fab7ef81249f1678183ca2202ebc7a6e510010",
+      "skills": [
+        "write-painless-specs"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/user-stories",
+      "commit": "9b4bcda807f063be4dc94fdef57943c9bcf61cd6",
+      "skills": [
+        "write-user-stories"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/task-breakdown",
+      "commit": "80234aa655553d3bfd22bfa1125366673de5874f",
+      "skills": [
+        "task-breakdown"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/architecture-decisions",
+      "commit": "d652b883562259cb55a6529faca8f0f85a4d2840",
+      "skills": [
+        "write-adr"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/ask-the-decider",
+      "commit": "5b381661e7a068d6d7be2fd94b787f1990fe5239",
+      "skills": [
+        "ask-the-decider"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/make-it-fail",
+      "commit": "a580ea533446364db7a75584a4b6a464867ea552",
+      "skills": [
+        "make-it-fail"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/show-the-proof",
+      "commit": "b202d5bac0d7a6a82dffa73ff431265fdf0544da",
+      "skills": [
+        "show-the-proof"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/seam-sense",
+      "commit": "2da30bf781180559fb0c3c144836e0fced73ea9a",
+      "skills": [
+        "seam-check",
+        "hotspot-survey"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/stop-the-train",
+      "commit": "7aa63e96759bf1cd04127b2a5c094f0b14b112ac",
+      "skills": [
+        "stop-the-train"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/prfaq-smoke-test",
+      "commit": "bf351ca8a46b80b77e8452d4c7924465be36239b",
+      "skills": [
+        "prfaq-smoke-test"
+      ],
+      "plugin": "rstack"
+    },
+    {
+      "repo": "robfold/no-ai-slop-ko",
+      "commit": "886bd49e0d517b8652ad5df5f4dacc94da068597",
+      "skills": [
+        "no-ai-slop-ko"
+      ],
+      "plugin": "rstack-writing-ko"
+    },
+    {
+      "repo": "robfold/ste-ko",
+      "commit": "cb96cb24c7dda6737f588f91d552a5126b035542",
+      "skills": [
+        "ste-ko"
+      ],
+      "plugin": "rstack-writing-ko",
+      "root_files": [
+        "tasks.md",
+        "SPEC.md",
+        "dictionary.md"
+      ]
+    },
+    {
+      "repo": "robfold/story-nonfiction-ko",
+      "commit": "af5268be7d9ca011b73e28dc0b4398b17a0c12ee",
+      "skills": [
+        "nf-scan",
+        "nf-design-write",
+        "nf-deslop",
+        "nf-review"
+      ],
+      "plugin": "rstack-writing-ko"
+    },
+    {
+      "repo": "robfold/story-webnovel-ko",
+      "commit": "3079020e69122cdf27b02c2134a1f75f87e81c85",
+      "skills": [
+        "wn-scan",
+        "wn-write",
+        "wn-deslop",
+        "wn-review"
+      ],
+      "plugin": "rstack-writing-ko"
+    }
+  ],
+  "linked": [
+    {
+      "repo": "robfold/scope-harisen",
+      "commit": "2966f83e065e48a961e9faa503d30deb4ad33e61",
+      "why": "Ships its own hooks; installed from its own repository at this commit."
+    }
+  ]
+}

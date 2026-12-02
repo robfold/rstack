@@ -1,0 +1,10 @@
+{
+  "name": "rstack-writing-ko",
+  "version": "0.1.0",
+  "description": "Rob's Korean writing skills for Claude Code: persuasive copy, UI copy, controlled Korean (STE-KO), AI-tell removal, and nonfiction and web-novel workflows.",
+  "author": { "name": "Rob", "url": "https://robfold.dev" },
+  "homepage": "https://github.com/robfold/rstack",
+  "repository": "https://github.com/robfold/rstack",
+  "license": "MIT",
+  "keywords": ["claude-code", "korean", "writing", "skills"]
+}

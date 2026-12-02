@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write ADR"
+  short_description: "Record architecture decisions with evidence"
+  default_prompt: "Use $write-adr to decide whether this choice needs an ADR and write it without inventing evidence."

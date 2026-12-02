@@ -1,0 +1,31 @@
+{
+  "name": "robfold",
+  "owner": {
+    "name": "Rob",
+    "url": "https://robfold.dev"
+  },
+  "metadata": {
+    "description": "Rob's skills for Claude Code, built for Claude Opus: one marketplace for everything robfold publishes."
+  },
+  "plugins": [
+    {
+      "name": "rstack",
+      "source": "./plugins/rstack",
+      "description": "Rob's skill stack for Claude Opus in Claude Code: evidence before every claim, a failing check before every fix, one decision at a time."
+    },
+    {
+      "name": "rstack-writing-ko",
+      "source": "./plugins/rstack-writing-ko",
+      "description": "Rob's Korean writing skills: copy, UI copy, controlled Korean, AI-tell removal, nonfiction and web-novel workflows."
+    },
+    {
+      "name": "scope-harisen",
+      "source": {
+        "source": "github",
+        "repo": "robfold/scope-harisen",
+        "sha": "2966f83e065e48a961e9faa503d30deb4ad33e61"
+      },
+      "description": "Tsukkomi partner for AI coding agents. Hooks catch scope creep and send the agent back to the current mission."
+    }
+  ]
+}

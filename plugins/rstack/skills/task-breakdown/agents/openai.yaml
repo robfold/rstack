@@ -1,0 +1,4 @@
+interface:
+  display_name: "Task Breakdown"
+  short_description: "Turn overwhelming work into doable next steps"
+  default_prompt: "Use $task-breakdown to break this overwhelming task into a manageable checklist with a clear first action."
