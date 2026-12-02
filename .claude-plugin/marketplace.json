@@ -5,7 +5,7 @@
     "url": "https://robfold.dev"
   },
   "metadata": {
-    "description": "Rob's skills for Claude Code, built for Claude Opus: one marketplace for everything robfold publishes."
+    "description": "Rob's coding workflow for Claude Opus, Korean writing skills, and Scope Harisen hooks for keeping agent work on task."
   },
   "plugins": [
     {
@@ -25,7 +25,8 @@
         "repo": "robfold/scope-harisen",
         "sha": "2966f83e065e48a961e9faa503d30deb4ad33e61"
       },
-      "description": "Tsukkomi partner for AI coding agents. Hooks catch scope creep and send the agent back to the current mission."
+      "description": "Tsukkomi partner for AI coding agents. Hooks catch scope creep and send the agent back to the current mission.",
+      "repository": "https://github.com/robfold/scope-harisen"
     }
   ]
 }
