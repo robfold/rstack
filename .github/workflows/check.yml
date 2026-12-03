@@ -13,3 +13,30 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/check.mjs
+
+  directory:
+    name: Directory lints
+    runs-on: ubuntu-latest
+    env:
+      CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild and compare the committed editions
+        run: |
+          node scripts/lint-directory.mjs
+          cp -a dist/directory "$RUNNER_TEMP/committed-directory"
+          node scripts/build-directory.mjs
+          diff -ru --no-dereference "$RUNNER_TEMP/committed-directory" dist/directory
+      - run: node scripts/lint-directory.mjs
+      - name: Exercise directory guards
+        run: npx --yes --package vitest@3.2.6 vitest run --globals --no-cache tests/directory.test.mjs
+      - name: Validate the catalog, regular plugins and directory editions
+        run: |
+          npm install --prefix "$RUNNER_TEMP/claude-cli" --no-audit --no-fund @anthropic-ai/claude-code@2.1.334
+          cli="$RUNNER_TEMP/claude-cli/node_modules/.bin/claude"
+          "$cli" plugin validate --strict .claude-plugin/marketplace.json
+          for plugin in plugins/*; do "$cli" plugin validate --strict "$plugin"; done
+          for plugin in dist/directory/*; do "$cli" plugin validate --profile directory --strict "$plugin"; done
