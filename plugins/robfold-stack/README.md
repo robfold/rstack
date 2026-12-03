@@ -1,4 +1,4 @@
-# rstack
+# robfold-stack
 
 Rob's skill stack for Claude Opus in Claude Code includes 15 skills, the `rob-mode` router, and two subagents. The router sets the rules and points each situation to one skill. For example, `make-it-fail` handles debugging and testing, and `show-the-proof` helps show the evidence in a pull request.
 
@@ -8,11 +8,11 @@ The worker, `rob-agent`, follows the router's rules. The read-only reviewer, `ro
 
 ```text
 /plugin marketplace add robfold/rstack
-/plugin install rstack@robfold
+/plugin install robfold-stack@robfold
 ```
 
 ## Example
 
 ```text
-/rstack:rob-mode A CSV export drops the last row. Create a failing test, fix the bug, and show the test result.
+/robfold-stack:rob-mode A CSV export drops the last row. Create a failing test, fix the bug, and show the test result.
 ```

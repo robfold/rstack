@@ -5,7 +5,7 @@ import { join, dirname, resolve } from "node:path";
 const root = resolve(dirname(new URL(import.meta.url).pathname), "..");
 const errors = [];
 const sources = JSON.parse(readFileSync(join(root, "sources.json"), "utf8")).sources;
-const own = { rstack: ["rob-mode"], "rstack-writing-ko": [] };
+const own = { "robfold-stack": ["rob-mode"], "robfold-writing-ko": [] };
 const allSkills = [];
 
 for (const plugin of Object.keys(own)) {
@@ -29,7 +29,7 @@ for (const name of skills) {
   }
 }
 for (const v of vendored) if (!skills.includes(v)) errors.push(`${plugin}/${v}: listed in sources.json but not synced`);
-if (plugin !== "rstack") continue;
+if (plugin !== "robfold-stack") continue;
 
 // Every skill the router names in bold must exist, and every bundled skill must be routed.
 const router = readFileSync(join(skillsDir, "rob-mode/SKILL.md"), "utf8");
@@ -45,8 +45,8 @@ for (const l of JSON.parse(readFileSync(join(root, "sources.json"), "utf8")).lin
   if (!e || e.source.sha !== l.commit) errors.push(`marketplace pin for ${l.repo} does not match sources.json`);
 }
 
-for (const a of readdirSync(join(root, "plugins/rstack/agents"))) {
-  const t = readFileSync(join(root, "plugins/rstack/agents", a), "utf8");
+for (const a of readdirSync(join(root, "plugins/robfold-stack/agents"))) {
+  const t = readFileSync(join(root, "plugins/robfold-stack/agents", a), "utf8");
   if (!/^name:\s*\S/m.test(t) || !/^description:\s*\S/m.test(t)) errors.push(`agent ${a}: name or description missing`);
   if (!/^model:\s*opus$/m.test(t)) errors.push(`agent ${a}: model is not opus`);
 }
@@ -64,4 +64,4 @@ for (const abs of walk(root)) {
 }
 
 if (errors.length) { console.error(errors.join("\n")); console.error(`FAIL ${errors.length}`); process.exit(1); }
-console.log(`OK ${allSkills.length} skills, ${readdirSync(join(root, "plugins/rstack/agents")).length} agents`);
+console.log(`OK ${allSkills.length} skills, ${readdirSync(join(root, "plugins/robfold-stack/agents")).length} agents`);

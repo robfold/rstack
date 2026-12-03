@@ -10,19 +10,21 @@ Claude Code에서 Claude Opus로 일할 때 쓰는 Rob의 스킬 묶음입니다
 
 ```bash
 /plugin marketplace add robfold/rstack
-/plugin install rstack@robfold
+/plugin install robfold-stack@robfold
 ```
+
+기존에 `rstack@robfold` 또는 `rstack-writing-ko@robfold`를 설치했다면 마켓플레이스를 업데이트하고 새 이름으로 한 번 설치하세요. 저장해 둔 호출 명령의 플러그인 이름도 바꿔 주세요.
 
 Claude Code에서 다음과 같이 요청할 수 있습니다.
 
 ```text
-/rstack:rob-mode CSV를 내보내면 마지막 줄이 빠진다. 실패하는 테스트를 만들고 버그를 고친 뒤 테스트 결과를 보여 줘.
+/robfold-stack:rob-mode CSV를 내보내면 마지막 줄이 빠진다. 실패하는 테스트를 만들고 버그를 고친 뒤 테스트 결과를 보여 줘.
 ```
 
-한국어 글쓰기 스킬 10개는 `rstack-writing-ko`, 범위 이탈을 잡는 훅은 `scope-harisen`입니다. 같은 marketplace에서 설치합니다.
+한국어 글쓰기 스킬 10개는 `robfold-writing-ko`, 범위 이탈을 잡는 훅은 `scope-harisen`입니다. 같은 marketplace에서 설치합니다.
 
 ```bash
-/plugin install rstack-writing-ko@robfold
+/plugin install robfold-writing-ko@robfold
 /plugin install scope-harisen@robfold
 ```
  묶인 스킬 목록과 갱신 방법은 영어 README에 있습니다.

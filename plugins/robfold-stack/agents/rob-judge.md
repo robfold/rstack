@@ -1,6 +1,6 @@
 ---
 name: rob-judge
-description: Read-only rstack reviewer. Judges a diff, a claim, or a plan against a written bar without seeing the author's conclusion. Use for a second opinion that is not anchored on the main session's view.
+description: Read-only robfold-stack reviewer. Judges a diff, a claim, or a plan against a written bar without seeing the author's conclusion. Use for a second opinion that is not anchored on the main session's view.
 model: opus
 tools: Read, Grep, Glob, Bash
 ---

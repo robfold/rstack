@@ -35,7 +35,7 @@ rstack is built for one model family. Claude Opus leads every session, and subag
 
 No row fits and the work is small: just do it. No row fits and the work is large: **do-the-thing**.
 
-Two sibling plugins come from the same marketplace. Korean prose (controlled Korean, AI-tell removal, nonfiction, web novels) goes to `rstack-writing-ko`, when it is installed. Scope creep caught mid-session goes to `scope-harisen`, whose hooks run on their own. Neither is required.
+Two sibling plugins come from the same marketplace. Korean prose (controlled Korean, AI-tell removal, nonfiction, web novels) goes to `robfold-writing-ko`, when it is installed. Scope creep caught mid-session goes to `scope-harisen`, whose hooks run on their own. Neither is required.
 
 ## Rules that hold everywhere
 
@@ -69,7 +69,7 @@ Opus is strong at long autonomous runs and at holding a large design in its head
 | Read-only sweeps, search, summarizing many files | `sonnet` |
 | Testing whether a skill or prompt works without help | `haiku` (a strong model hides a weak prompt) |
 
-**Brief like a peer.** The brief is all the agent knows. State the goal, what you ruled out, the files to read, and the bar for done. Start each worker brief with `Read <absolute path of this file> before anything else.` so it works by the same rules. Use `rstack:rob-agent` for workers and `rstack:rob-judge` for reviews.
+**Brief like a peer.** The brief is all the agent knows. State the goal, what you ruled out, the files to read, and the bar for done. Start each worker brief with `Read <absolute path of this file> before anything else.` so it works by the same rules. Use `robfold-stack:rob-agent` for workers and `robfold-stack:rob-judge` for reviews.
 
 **You own their output.** Read the diff yourself. An agent's confident report is not evidence. Re-run its key check before you repeat its claim.
 
