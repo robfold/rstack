@@ -1,6 +1,6 @@
 {
   "name": "rstack",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Rob's skill stack for Claude Opus in Claude Code: evidence before every claim, a failing check before every fix, one decision at a time, and subagents only when they buy accuracy.",
   "author": { "name": "Rob", "url": "https://robfold.dev" },
   "homepage": "https://github.com/robfold/rstack",
