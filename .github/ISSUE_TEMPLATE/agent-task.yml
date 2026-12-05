@@ -1,0 +1,37 @@
+name: Agent task
+description: Give an implementation agent a testable change to deliver.
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: Current behavior
+      description: Describe the starting state. For a bug, include a minimal example.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected behavior
+      description: Describe what a user or caller will observe, including relevant edge cases.
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Acceptance checks
+      description: Give the reviewer a command or observable result for each criterion.
+      placeholder: "Running the export on a one-row input returns that row."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope boundary
+      description: Name adjacent work to leave for another task, or enter None.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Interfaces and evidence
+      description: Link the relevant contract, sample input, decision, or parent gate, if available.
