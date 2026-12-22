@@ -7,7 +7,7 @@
       "skills": [
         "do-the-thing"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/one-word-one-thing",
@@ -17,7 +17,7 @@
         "term-keeper",
         "poke-holes-with-terms"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/painless-spec",
@@ -25,7 +25,7 @@
       "skills": [
         "write-painless-specs"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/user-stories",
@@ -33,7 +33,7 @@
       "skills": [
         "write-user-stories"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/task-breakdown",
@@ -41,7 +41,7 @@
       "skills": [
         "task-breakdown"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/architecture-decisions",
@@ -49,7 +49,7 @@
       "skills": [
         "write-adr"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/ask-the-decider",
@@ -57,7 +57,7 @@
       "skills": [
         "ask-the-decider"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/make-it-fail",
@@ -65,7 +65,7 @@
       "skills": [
         "make-it-fail"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/show-the-proof",
@@ -73,7 +73,7 @@
       "skills": [
         "show-the-proof"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/seam-sense",
@@ -82,7 +82,7 @@
         "seam-check",
         "hotspot-survey"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/stop-the-train",
@@ -90,7 +90,7 @@
       "skills": [
         "stop-the-train"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/prfaq-smoke-test",
@@ -98,7 +98,7 @@
       "skills": [
         "prfaq-smoke-test"
       ],
-      "plugin": "rstack"
+      "plugin": "robfold-stack"
     },
     {
       "repo": "robfold/no-ai-slop-ko",
@@ -106,7 +106,7 @@
       "skills": [
         "no-ai-slop-ko"
       ],
-      "plugin": "rstack-writing-ko"
+      "plugin": "robfold-writing-ko"
     },
     {
       "repo": "robfold/ste-ko",
@@ -114,7 +114,7 @@
       "skills": [
         "ste-ko"
       ],
-      "plugin": "rstack-writing-ko",
+      "plugin": "robfold-writing-ko",
       "root_files": [
         "tasks.md",
         "SPEC.md",
@@ -130,7 +130,7 @@
         "nf-deslop",
         "nf-review"
       ],
-      "plugin": "rstack-writing-ko"
+      "plugin": "robfold-writing-ko"
     },
     {
       "repo": "robfold/story-webnovel-ko",
@@ -141,7 +141,7 @@
         "wn-deslop",
         "wn-review"
       ],
-      "plugin": "rstack-writing-ko"
+      "plugin": "robfold-writing-ko"
     }
   ],
   "linked": [

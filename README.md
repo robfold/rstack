@@ -10,25 +10,27 @@ It is built for one model family. Opus leads. Subagents run on Opus, Sonnet, or 
 
 ```bash
 /plugin marketplace add robfold/rstack
-/plugin install rstack@robfold
+/plugin install robfold-stack@robfold
 ```
+
+If you installed `rstack@robfold` or `rstack-writing-ko@robfold`, update the marketplace and install the renamed plugin once. Saved commands using the old namespace need the new name.
 
 For example, in Claude Code:
 
 ```text
-/rstack:rob-mode A CSV export drops the last row. Create a failing test, fix the bug, and show the test result.
+/robfold-stack:rob-mode A CSV export drops the last row. Create a failing test, fix the bug, and show the test result.
 ```
 
 The same marketplace carries everything robfold publishes:
 
 | Plugin | What it is |
 |---|---|
-| `rstack` | The stack below: 15 skills, the `rob-mode` router, two subagents. |
-| `rstack-writing-ko` | 10 Korean writing skills: `ste-ko`, `no-ai-slop-ko`, and the nonfiction (`nf-*`) and web-novel (`wn-*`) sets. |
+| `robfold-stack` | The stack below: 15 skills, the `rob-mode` router, two subagents. |
+| `robfold-writing-ko` | 10 Korean writing skills: `ste-ko`, `no-ai-slop-ko`, and the nonfiction (`nf-*`) and web-novel (`wn-*`) sets. |
 | `scope-harisen` | Hooks that catch scope creep and send the agent back to the current mission. Installed from its own repository at a pinned commit. |
 
 ```bash
-/plugin install rstack-writing-ko@robfold
+/plugin install robfold-writing-ko@robfold
 /plugin install scope-harisen@robfold
 ```
 
@@ -69,6 +71,15 @@ node scripts/check.mjs   # names, links, licenses, router coverage, duplicate na
 ```
 
 To update a skill, bump its commit in `sources.json`, run both, and commit the result.
+
+## Directory editions
+
+The regular marketplace installs from `plugins/`. The two directory editions use written checklists in place of executable helpers. Each generated folder is a separate plugin root:
+
+- `dist/directory/robfold-stack`
+- `dist/directory/robfold-writing-ko`
+
+Edit the corresponding Markdown in `directory-overlays/`, then run `node scripts/build-directory.mjs` and `node scripts/lint-directory.mjs`. Commit the generated folders with the edits. After updating pinned sources, review the manual checklists against the updated helpers before rebuilding.
 
 ## License
 
