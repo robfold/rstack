@@ -65,10 +65,15 @@ Every bundled skill except `rob-mode` comes from its own robfold repository at a
 
 ```bash
 ./scripts/sync.sh        # copy pinned skills into plugins/<plugin>/skills/
+npm ci --ignore-scripts
 node scripts/check.mjs   # names, links, licenses, router coverage, duplicate names, and pins
 ```
 
 To update a skill, bump its commit in `sources.json`, run both, and commit the result.
+
+### Check the installed plugin
+
+Run `bash scripts/smoke-installed.sh` from a checkout with Claude Code installed. It installs the committed marketplace in a temporary project and checks the installed router, regression skill and reviewer. Add `--live` to run the CSV regression with Opus and check the observed failing and passing runs. Live mode needs model credentials available to the isolated CLI process.
 
 ## License
 

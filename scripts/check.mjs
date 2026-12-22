@@ -2,6 +2,8 @@
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join, dirname, resolve } from "node:path";
 
+import { readFrontmatter } from "./frontmatter.mjs";
+
 const root = resolve(dirname(new URL(import.meta.url).pathname), "..");
 const errors = [];
 const sources = JSON.parse(readFileSync(join(root, "sources.json"), "utf8")).sources;
@@ -17,11 +19,12 @@ for (const name of skills) {
   const file = join(skillsDir, name, "SKILL.md");
   if (!existsSync(file)) { errors.push(`${name}: no SKILL.md`); continue; }
   const text = readFileSync(file, "utf8");
-  const fm = text.match(/^---\n([\s\S]*?)\n---/);
-  if (!fm) { errors.push(`${name}: no frontmatter`); continue; }
-  const n = fm[1].match(/^name:\s*(.+)$/m)?.[1].trim();
-  if (n !== name) errors.push(`${name}: frontmatter name is "${n}"`);
-  if (!/^description:\s*\S/m.test(fm[1])) errors.push(`${name}: no description`);
+  try {
+    const meta = readFrontmatter(text);
+    if (meta.name !== name) errors.push(`${name}: frontmatter name is "${meta.name}"`);
+  } catch (error) {
+    errors.push(`${plugin}/${name}: ${error.message}`);
+  }
   if (!vendored.has(name) && !own[plugin].includes(name)) errors.push(`${name}: not in sources.json and not an rstack skill`);
   if (vendored.has(name) && !existsSync(join(skillsDir, name, "LICENSE"))) errors.push(`${name}: source LICENSE missing`);
   for (const [, link] of text.matchAll(/\]\((\.{1,2}\/[^)#\s]+)/g)) {
@@ -47,15 +50,19 @@ for (const l of JSON.parse(readFileSync(join(root, "sources.json"), "utf8")).lin
 
 for (const a of readdirSync(join(root, "plugins/rstack/agents"))) {
   const t = readFileSync(join(root, "plugins/rstack/agents", a), "utf8");
-  if (!/^name:\s*\S/m.test(t) || !/^description:\s*\S/m.test(t)) errors.push(`agent ${a}: name or description missing`);
-  if (!/^model:\s*opus$/m.test(t)) errors.push(`agent ${a}: model is not opus`);
+  try {
+    const meta = readFrontmatter(t);
+    if (meta.model !== "opus") errors.push(`agent ${a}: model is not opus`);
+  } catch (error) {
+    errors.push(`agent ${a}: ${error.message}`);
+  }
 }
 
 // Nothing that names the machine it was built on: build leftovers, or absolute home and temp paths
 // in any file, text or binary. Walks the disk, so files git ignores are caught too.
 const machinePath = /\/(Users|home)\/[A-Za-z0-9._-]+\/|\/private\/(tmp|var)\/|[A-Za-z]:\\Users\\/;
 const walk = (dir) => readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-  e.name === ".git" || e.name === ".cache" ? [] : e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]);
+  e.name === ".git" || e.name === ".cache" || (dir === root && e.name === "node_modules") ? [] : e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)]);
 for (const abs of walk(root)) {
   const f = abs.slice(root.length + 1);
   if (/(^|\/)(__pycache__|\.DS_Store)(\/|$)|\.pyc$/.test(f)) { errors.push(`build leftover: ${f}`); continue; }
